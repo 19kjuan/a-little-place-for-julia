@@ -77,34 +77,39 @@ export const config: SiteConfig = {
     intro: 'Dos años de amistad caben en muchos momentos. Estos son algunos de los que guardo con más cariño.',
     items: [
       {
-        date: '[Fecha en que empezó todo]',
+        date: '21 de noviembre de 2025',
         title: 'El día que comenzó nuestra amistad',
-        description: '[Escribe aquí cómo os conocisteis y qué recuerdas de ese primer día.]',
-        details: '[Opcional: un detalle extra que aparece al pulsar "Leer más".]',
+        description:
+          'Nos conocimos en Roblox, en el juego de voleibol. Te dije que estabas muy fuerte porque hacías un montón de aces con tu saque, y tú te reíste. Ahí empecé a hablarte… y al final terminamos pasándonos nuestros Instagram.',
+        details: 'Quién iba a pensar que un saque imposible de devolver iba a ser el comienzo de una amistad tan bonita.',
         icon: 'sparkles',
       },
       {
-        date: '[Fecha o época]',
+        date: 'Nuestros primeros días',
         title: 'Nuestros primeros recuerdos',
-        description: '[Escribe aquí esos primeros momentos que marcaron el inicio de vuestra amistad.]',
+        description:
+          'Nuestros primeros recuerdos fueron jugando Roblox, más específicamente Murder Mystery, donde siempre me ganabas (jajaja). Y bueno, después de eso vinieron muchísimas cosas más.',
         icon: 'camera',
       },
       {
-        date: '[Fecha o época]',
+        date: 'Desde el principio',
         title: 'Momentos divertidos',
-        description: '[Escribe aquí esa anécdota que todavía os hace reír.]',
+        description:
+          'Un día te pregunté si sabías qué era la salchipapa y me respondiste: «patatas y salchichas bomboclat». Me hizo reír muchísimo, y tú también te reíste. Y cómo olvidar todas esas partidas de Murder Mystery en las que siempre terminabas ganándome.',
         icon: 'laugh',
       },
       {
-        date: '[Fecha o época]',
+        date: 'Día tras día',
         title: 'Conversaciones inolvidables',
-        description: '[Escribe aquí sobre esas conversaciones que no se olvidan.]',
+        description:
+          'De un juego pasamos a hablar de todo: de cómo nos fue el día, de lo que nos preocupa, de lo que nos hace felices y de tonterías que solo nosotros entendemos. Aunque estemos lejos, hablar contigo se siente como tenerte cerca.',
         icon: 'message',
       },
       {
-        date: 'Dos años después',
+        date: 'Hoy',
         title: 'Lo que ha significado nuestra amistad',
-        description: '[Escribe aquí lo que han significado para ti estos dos años de amistad.]',
+        description:
+          'Lo que empezó con un saque en un juego de voleibol se convirtió en una de las amistades más bonitas que tengo. Gracias por las risas, por las partidas (aunque siempre me ganes), por escucharme y por estar ahí a pesar de la distancia. Eres una persona muy especial para mí y espero que esta amistad dure muchísimo más.',
         icon: 'heart',
       },
     ],
