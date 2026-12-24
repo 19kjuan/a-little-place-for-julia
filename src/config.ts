@@ -77,34 +77,39 @@ export const config: SiteConfig = {
     intro: 'Dos años de amistad caben en muchos momentos. Estos son algunos de los que guardo con más cariño.',
     items: [
       {
-        date: '[Fecha en que empezó todo]',
+        date: '21 de noviembre de 2025',
         title: 'El día que comenzó nuestra amistad',
-        description: '[Escribe aquí cómo os conocisteis y qué recuerdas de ese primer día.]',
-        details: '[Opcional: un detalle extra que aparece al pulsar "Leer más".]',
+        description:
+          'Nos conocimos en Roblox, en un juego de voleibol. Te dije que estabas muy fuerte porque hacías muchos aces con tu saque, te reíste… y ahí empezamos a hablar. Terminamos pasándonos nuestros Instagram y desde entonces no paramos.',
+        details: 'Quién iba a decir que un simple partido de voleibol en Roblox sería el comienzo de todo esto.',
         icon: 'sparkles',
       },
       {
-        date: '[Fecha o época]',
+        date: 'Los días siguientes',
         title: 'Nuestros primeros recuerdos',
-        description: '[Escribe aquí esos primeros momentos que marcaron el inicio de vuestra amistad.]',
+        description:
+          'Empezamos a jugar más seguido, casi siempre en Roblox y sobre todo a Murder Mystery. Siempre me ganabas, jajaja, y aun así yo volvía por más. Esos primeros días fueron los que hicieron que todo empezara a ser especial.',
         icon: 'camera',
       },
       {
-        date: '[Fecha o época]',
+        date: 'Cualquier día jugando',
         title: 'Momentos divertidos',
-        description: '[Escribe aquí esa anécdota que todavía os hace reír.]',
+        description:
+          'Aquella vez te pregunté si sabías qué era la salchipapa y me respondiste "patatas y salchichas, bomboclat". Me reí muchísimo y tú también te reíste. Y otra que no olvido: cuando jugábamos Murder Mystery y me ganabas una y otra vez.',
         icon: 'laugh',
       },
       {
-        date: '[Fecha o época]',
+        date: 'Entre partida y partida',
         title: 'Conversaciones inolvidables',
-        description: '[Escribe aquí sobre esas conversaciones que no se olvidan.]',
+        description:
+          'Esas charlas que empezaban hablando del juego y terminaban hablando de todo: de nuestras cosas, de lo mucho que nos reíamos y de lo bien que la pasábamos. Son de esas conversaciones que no olvidas aunque no recuerdes de qué hablabas.',
         icon: 'message',
       },
       {
-        date: 'Dos años después',
+        date: 'Hoy',
         title: 'Lo que ha significado nuestra amistad',
-        description: '[Escribe aquí lo que han significado para ti estos dos años de amistad.]',
+        description:
+          'Lo que empezó con un partido de voleibol se convirtió en una de las amistades que más quiero. Jugábamos Roblox, sí, pero con el tiempo te volviste alguien muy importante para mí. Gracias por cada risa, cada partida y cada momento compartido.',
         icon: 'heart',
       },
     ],
@@ -193,11 +198,24 @@ export const config: SiteConfig = {
     cards: [
       {
         prompt: 'Algo que quiero que nunca olvides...',
-        message: '[Escribe aquí tu mensaje. Por ejemplo: que, aunque estemos lejos, siempre vas a tener a alguien al otro lado del océano pensando en ti.]',
+        message:
+          'Te quiero un montón y jamás dejaré que te pase nada malo. Me tienes a mí y puedes confiar plenamente en mí; siempre estaré ahí para ti, mi reina.',
       },
-      { prompt: 'Una de las cosas que más aprecio de ti...', message: '[Escribe aquí tu mensaje.]' },
-      { prompt: 'Un deseo que tengo para nuestra amistad...', message: '[Escribe aquí tu mensaje.]' },
-      { prompt: 'Algo que quizás nunca te he dicho...', message: '[Escribe aquí tu mensaje.]' },
+      {
+        prompt: 'Una de las cosas que más aprecio de ti...',
+        message:
+          'Son todas las cosas, pero lo que más aprecio es tu ser; simplemente tú como eres, lo linda que eres, esa personita tan especial como te muestras tú misma siempre. Eso me encanta.',
+      },
+      {
+        prompt: 'Un deseo que tengo para nuestra amistad...',
+        message:
+          'Poder conocerte en persona y compartir momentos inolvidables, y que nuestra gran y linda amistad no se quede detrás de una pantalla. Y sé que va a ser así: nos conoceremos y seremos muy buenos amigos… inolvidables.',
+      },
+      {
+        prompt: 'Algo que quizás nunca te he dicho...',
+        message:
+          'Creo que ya te he dicho todo, jaja, pero me alegras los días: cada mañana al levantar veo tu mensajito y me sacas una sonrisa. De verdad eres muy especial para mí. Te quiero un montón, mi Julia.',
+      },
     ],
   },
 
